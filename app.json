@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "chat_app",
+    "slug": "chat_app",
+    "scheme": "chatapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zaheerchoudhari.chatapp"
+    },
+    "android": {
+      "package": "com.zaheerchoudhari.chatapp",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "1cb4f01c-e2ba-4b6d-87e7-5cd350c542a9"
+      }
+    },
+    "owner": "zaheerchoudhari"
+  }
+}
